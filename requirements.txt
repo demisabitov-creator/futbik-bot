@@ -1,0 +1,5 @@
+aiogram
+aiosqlite
+aiogram-webhook[fastapi]
+fastapi
+uvicorn
