@@ -643,7 +643,7 @@ async def play_card(cb: types.CallbackQuery):
 # ======================
 
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-WEBHOOK_BASE_URL = os.environ["WEBHOOK_URL"]  # например https://futbik-bot.onrender.com
+WEBHOOK_BASE_URL = os.environ.get("WEBHOOK_URL", "").rstrip("/")  
 
 bot = Bot(token=BOT_TOKEN)
 
